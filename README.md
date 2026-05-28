@@ -1,36 +1,82 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Zeppy Rides — Landing Page
+
+A modern, responsive marketing site for **Zeppy Rides**, a women-led bike taxi platform made for women, by women.
+
+## Tech Stack
+
+- **Next.js 16** (App Router)
+- **TypeScript**
+- **Tailwind CSS v4**
+- **Framer Motion**
+- **Lucide React**
 
 ## Getting Started
 
-First, run the development server:
-
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000).
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```bash
+npm run build   # Production build
+npm run start   # Start production server
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Project Structure
 
-## Learn More
+```
+zeppy_rides_web/
+├── public/
+│   └── logo.png                 # Brand logo (rider illustration)
+├── src/
+│   ├── app/
+│   │   ├── layout.tsx           # Root layout, fonts, metadata
+│   │   ├── page.tsx             # Landing page composition
+│   │   └── globals.css          # Theme, gradients, utilities
+│   ├── components/
+│   │   ├── layout/
+│   │   │   ├── Navbar.tsx       # Sticky glass navbar
+│   │   │   └── Footer.tsx
+│   │   ├── sections/
+│   │   │   ├── Hero.tsx
+│   │   │   ├── Features.tsx
+│   │   │   ├── Stats.tsx
+│   │   │   ├── HowItWorks.tsx
+│   │   │   ├── Safety.tsx
+│   │   │   ├── Testimonials.tsx
+│   │   │   └── Download.tsx     # CTA / app download
+│   │   └── ui/
+│   │       ├── Button.tsx
+│   │       └── SectionHeading.tsx
+│   └── lib/
+│       ├── constants.ts         # Copy, nav links, content data
+│       └── animations.ts        # Framer Motion variants
+├── package.json
+└── README.md
+```
 
-To learn more about Next.js, take a look at the following resources:
+## Design
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+| Token        | Value     |
+| ------------ | --------- |
+| Purple       | `#7C3AED` |
+| Lavender     | `#C4B5FD` |
+| Soft black   | `#111827` |
+| Heading font | Poppins   |
+| Body font    | Inter     |
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Sections
 
-## Deploy on Vercel
+1. **Hero** — Headline, CTAs, floating logo animation
+2. **Features** — Six benefit cards
+3. **Stats** — Social proof metrics
+4. **How It Works** — Three-step flow
+5. **Safety** — Trust & verification highlights
+6. **Testimonials** — Rider & captain stories
+7. **Download** — App store CTA gradient block
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## License
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Private — Zeppy Rides.
