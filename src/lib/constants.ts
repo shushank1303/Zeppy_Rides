@@ -155,7 +155,7 @@ export const MISSION_STATS = [
 
 export const FOUNDER_MESSAGE = {
   quote:
-    "We started Zeppy because every woman deserves to move through her city without fear. This isn't just a company — it's a promise to our sisters, mothers, and daughters.",
+    "We started Zeppy because every woman deserves to move through her city without fear. This isn't just a company — it's a promise of Safety and Comfort to our sisters, mothers, and daughters.",
   name: "Shushank Raj",
   title: "  Founder",
 } as const;
@@ -194,20 +194,20 @@ export const STATS = [
 export const TESTIMONIALS = [
   {
     quote:
-      "Finally a ride service where I feel completely at ease. My captain was professional and the app is beautiful.",
+      "We’ve been waiting for a mobility platform that genuinely prioritizes women’s safety and comfort. Zeppy feels like the future of safer travel.",
     name: "Priya Sharma",
-    role: "Software Engineer, Bangalore",
+    role: "Student, Early Access Subscriber",
   },
   {
     quote:
-      "As a working mother, Zeppy Rides has become my daily commute partner. Safe, affordable, and always on time.",
-    name: "Ananya Reddy",
-    role: "Marketing Manager, Hyderabad",
+      "Love the vision behind Zeppy Rides. A women-focused ride experience with safety features like SOS and live tracking is exactly what cities need.",
+    name: "Ananya Singh",
+    role: "Student, Early Access Subscriber",
   },
   {
     quote:
-      "Being a captain with Zeppy feels empowering. We're building something meaningful for women across the city.",
-    name: "Meera K.",
-    role: "Zeppy Captain, Chennai",
+      "Excited to see a platform built around women’s everyday travel concerns. The concept already feels thoughtful, modern, and empowering.",
+    name: "Meera Kumari",
+    role: "Working Professional, Early Access Subscriber",
   },
 ] as const;

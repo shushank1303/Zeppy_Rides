@@ -45,9 +45,9 @@ export function Mission() {
               Our Mission
             </span>
             <h2 className="text-4xl sm:text-5xl lg:text-6xl xl:text-[3.5rem] font-bold leading-[1.08] tracking-tight text-white">
-              Built By Women,{" "}
+              Built for Women's{" "}
               <span className="text-transparent bg-clip-text bg-gradient-to-r from-lavender via-purple to-violet-400">
-                For Women
+                Safety and Comfort
               </span>
             </h2>
             <p className="mt-8 text-xl sm:text-2xl text-white/70 leading-relaxed font-light">
